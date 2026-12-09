@@ -63,9 +63,7 @@ export function EstimatedRiskInfoDialog({
                   <Text key={index}>
                     <b>{index + 1}</b>: 20<sup>{index - 2}</sup> = {option}{' '}
                     {t('infoDialog.probabilityUnit')} ={' '}
-                    <b>
-                      {t(probabilityIndexToTranslationKeys[index] as any, {})}
-                    </b>
+                    <b>{t(probabilityIndexToTranslationKeys[index])}</b>
                     <br />
                   </Text>
                 ))}
@@ -84,9 +82,7 @@ export function EstimatedRiskInfoDialog({
                   <Text key={index}>
                     <b>{index + 1}</b>: 20<sup>{index + 3}</sup> ={' '}
                     {formatNOK(option)} {t('infoDialog.consequenceUnit')} ={' '}
-                    <b>
-                      {t(consequenceIndexToTranslationKeys[index] as any, {})}
-                    </b>
+                    <b>{t(consequenceIndexToTranslationKeys[index])}</b>
                   </Text>
                 ))}
               </Flex>
