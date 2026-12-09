@@ -380,21 +380,21 @@ export function roundProbabilityToNearestProbabilityOption(
   return Math.pow(BASE_NUMBER, findProbabilityIndex(probability) - 2);
 }
 
-export const consequenceIndexToTranslationKeys: Record<number, string> = {
-  0: 'infoDialog.consequenceDescription.oneworkday',
-  1: 'infoDialog.consequenceDescription.oneworkmonth',
-  2: 'infoDialog.consequenceDescription.oneworkyear',
-  3: 'infoDialog.consequenceDescription.20workyears',
-  4: 'infoDialog.consequenceDescription.400workyears',
-};
+export const consequenceIndexToTranslationKeys = [
+  'infoDialog.consequenceDescription.oneworkday',
+  'infoDialog.consequenceDescription.oneworkmonth',
+  'infoDialog.consequenceDescription.oneworkyear',
+  'infoDialog.consequenceDescription.20workyears',
+  'infoDialog.consequenceDescription.400workyears',
+] as const;
 
-export const probabilityIndexToTranslationKeys: Record<number, string> = {
-  0: 'infoDialog.probabilityDescription.every400years',
-  1: 'infoDialog.probabilityDescription.every20years',
-  2: 'infoDialog.probabilityDescription.annualy',
-  3: 'infoDialog.probabilityDescription.monthly',
-  4: 'infoDialog.probabilityDescription.daily',
-};
+export const probabilityIndexToTranslationKeys = [
+  'infoDialog.probabilityDescription.every400years',
+  'infoDialog.probabilityDescription.every20years',
+  'infoDialog.probabilityDescription.annualy',
+  'infoDialog.probabilityDescription.monthly',
+  'infoDialog.probabilityDescription.daily',
+] as const;
 
 export const actionStatusOptionsToTranslationKeys: Record<
   ActionStatusOptions,
